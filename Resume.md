@@ -11,7 +11,7 @@ Highly motivated and results-oriented Backend Software Engineer with a proven tr
 ---
 
 ### **Technical Skills**
-**Languages & Frameworks:** Python (Django), C# (ASP.NET Core)
+**Languages & Frameworks:** Python (Django), C# (ASP.NET Core)  
 **Databases:** PostgreSQL, MongoDB, InfluxDB  
 **Containerization & Orchestration:** Docker  
 **Messaging Queues:** Kafka, RabbitMQ  
@@ -36,7 +36,7 @@ FinTech & Real Estate Applications
 - Built market maker bots to enhance liquidity in trading platforms.
 
 **Co-Founder & Senior Backend Developer**  
-*Propisin.com* — Jun 2022 - Present  
+*Propisin.com* — Jun 2023 - Present  
 PropTech and AI-Powered Real Estate Valuation Platform
 - Co-founded and led backend development for an ML-powered house price estimation platform.
 - Scaled backend to support a 3x increase in user traffic through microservices architecture.
@@ -61,7 +61,7 @@ Financial Application Development (Exchange)
 - Developed and deployed a bank-integrated token purchasing platform (ROTANA).
 
 **Freelance Backend Engineer**  
-*SangYab* — Sep 2021 - Mar 2022  
+*sangyab.com* — Sep 2021 - Mar 2022  
 Online Stone Marketplace
 - Built backend modules for company registration, product listings, and representative dashboards.
 
