@@ -11,7 +11,7 @@ Highly motivated and results-oriented Backend Software Engineer with a proven tr
 ---
 
 ### **Technical Skills**
-**Languages & Frameworks:** Python (Django), C# (ASP.NET Core) 
+**Languages & Frameworks:** Python (Django), C# (ASP.NET Core)
 **Databases:** PostgreSQL, MongoDB, InfluxDB  
 **Containerization & Orchestration:** Docker  
 **Messaging Queues:** Kafka, RabbitMQ  
@@ -26,7 +26,7 @@ Highly motivated and results-oriented Backend Software Engineer with a proven tr
 ### **Work Experience**
 
 **Co-Founder & Senior Backend Engineer**  
-*metrilan.com & tokenision.com* — Mar 2023 - Present  
+*metriland.com & tokenision.com* — Mar 2023 - Present  
 FinTech & Real Estate Applications
 - Spearheaded the design of scalable, multi-service architecture, improving system scalability by 40%.
 - Developed and maintained wallet, advanced market, ITO, OTC, and PAY microservices.
