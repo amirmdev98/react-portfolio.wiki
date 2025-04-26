@@ -1,21 +1,23 @@
 **Amir Mohamad Davoudi**  
-Email: amirmdavoodi103@gmail.com  
+Email: [amirmdavoodi103@gmail.com](mailto:amirmdavoodi103@gmail.com)  
 LinkedIn: linkedin.com/in/amirmohamd-davoodi  
 Location: Iran  
 
 ---
 
 ### **Profile**
-Backend Software Engineer with strong experience in designing and building scalable microservices. Proven skills in system architecture, REST/gRPC APIs, and asynchronous processing using tools like Celery and RabbitMQ. Focused on performance optimization, clean architecture, and team collaboration.
+Highly motivated and results-oriented Backend Software Engineer with a proven track record of designing and building scalable microservices for FinTech and real estate platforms. Expertise in system architecture, REST/gRPC APIs, and performance optimization. Passionate about clean architecture, async programming, and driving business growth through technology.
 
 ---
 
 ### **Technical Skills**
-**Languages & Frameworks:** Python (Django), C# (ASP.NET Core), Solidity  
+**Languages & Frameworks:** Python (Django), C# (ASP.NET Core) 
 **Databases:** PostgreSQL, MongoDB, InfluxDB  
-**Tools & Technologies:** Docker, Git, Redis, Memcached, Celery, Kafka, RabbitMQ, Elasticsearch  
+**Containerization & Orchestration:** Docker  
+**Messaging Queues:** Kafka, RabbitMQ  
+**Caching:** Redis, Memcached  
+**Other Tools & Technologies:** Celery, Elasticsearch, Git, OpenAPI  
 **Architecture:** Microservices, REST APIs, gRPC, TDD, OOP  
-**DevOps:** Docker, Git, OpenAPI  
 **Languages:** Persian (Native), English (Limited Working Proficiency)  
 **Certifications:** Coursera - Blockchain Basics
 
@@ -24,31 +26,44 @@ Backend Software Engineer with strong experience in designing and building scala
 ### **Work Experience**
 
 **Co-Founder & Senior Backend Engineer**  
-*Aone Capital Management* — Mar 2023 – Present  
+*metrilan.com & tokenision.com* — Mar 2023 - Present  
 FinTech & Real Estate Applications
-- Designed architecture and database schemas for multi-service platforms
-- Developed and maintained wallet, market (advanced/ITO/OTC), and PAY microservices
-- Implemented periodic task automation via an offline job microservice
-- Led server-side development for a P2P trading platform with referral and notification systems
-- Built market maker bots and handled the backend for real estate tokenization
+- Spearheaded the design of scalable, multi-service architecture, improving system scalability by 40%.
+- Developed and maintained wallet, advanced market, ITO, OTC, and PAY microservices.
+- Separated wallet and payment services to enable future transition to blockchain technologies with minimal system changes.
+- Implemented offline job automation using Celery, reducing manual intervention by 20+ hours per month.
+- Led server-side development for a P2P trading platform with referral and notification features, increasing user engagement.
+- Built market maker bots to enhance liquidity in trading platforms.
 
-**Co-Founder & Backend Developer**  
-*Propisin.com* — [Start Date] – Present  
-AI-Powered Real Estate Valuation Platform
-- Co-founded and led backend development for an ML-powered house price estimation platform
-- Designed and scaled microservices architecture tailored for high-volume property valuation requests
-- Integrated machine learning pipelines with REST APIs and optimized system performance
+**Co-Founder & Senior Backend Developer**  
+*Propisin.com* — Jun 2022 - Present  
+PropTech and AI-Powered Real Estate Valuation Platform
+- Co-founded and led backend development for an ML-powered house price estimation platform.
+- Scaled backend to support a 3x increase in user traffic through microservices architecture.
+- Integrated machine learning models with REST APIs, delivering real-time property valuations.
+- Refactored and optimized all database queries, improving system response times by 35%.
+- Implemented asynchronous programming (async/await), reducing critical API response times by 200ms.
+- Designed and implemented robust integrations with third-party services for external data sourcing.
+- Transitioned monolithic services to microservices architecture after B2B demand surged, boosting reliability and performance.
 
-**Senior Backend Developer**  
-*Rayan Adyneh* — Jul 2022 – Mar 2023  
+**Backend Developer**  
+*Daftarfile.com* — [Jul 2024] - Present  
+Real Estate Listing Platform
+- Developed and maintained the backend for a dedicated platform allowing real estate agents to create, manage, and view property listings for buying, selling, and renting.
+- Designed the file management system similar to the "Divar" platform filing section, improving user experience for real estate professionals.
+- Built scalable APIs for listing management, search optimization, and user authentication.
+- Optimized database queries and ensured system scalability to handle high user load.
+
+**Backend Developer**  
+*Rayan Adyneh* — Jul 2022 - Mar 2023  
 Financial Application Development (Exchange)
-- Refactored exchange backend and trading bot systems
-- Developed a bank-integrated token purchasing platform (ROTANA)
+- Refactored legacy exchange backend, enhancing system performance and reducing error rates.
+- Developed and deployed a bank-integrated token purchasing platform (ROTANA).
 
 **Freelance Backend Engineer**  
-*SangYab* — Sep 2021 – Mar 2022  
+*SangYab* — Sep 2021 - Mar 2022  
 Online Stone Marketplace
-- Built backend modules for company registration, product listings, and representative dashboards
+- Built backend modules for company registration, product listings, and representative dashboards.
 
 ---
 
@@ -62,6 +77,10 @@ Online Stone Marketplace
 ---
 
 ### **Projects & Contributions**
-- **ISC Conference Website Backend:** Built authentication, profile, and admin features
-- **AI Financial Forecasting:** Designed LSTM-based profit prediction model for markets
+- **ISC Conference Website Backend:** Developed authentication, profile management, and admin panel modules.
+- **AI Financial Forecasting:** Designed and implemented an LSTM-based profit prediction model for financial markets using Python and TensorFlow.
+
+---
+
+_References available upon request._
 
