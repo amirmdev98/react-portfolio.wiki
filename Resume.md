@@ -36,7 +36,7 @@ FinTech & Real Estate Applications
 - Built market maker bots to enhance liquidity in trading platforms.
 
 **Co-Founder & Senior Backend Developer**  
-*Propisin.com* — Jun 2023 - Present  
+*Propision.com* — Jun 2023 - Present  
 PropTech and AI-Powered Real Estate Valuation Platform
 - Co-founded and led backend development for an ML-powered house price estimation platform.
 - Scaled backend to support a 3x increase in user traffic through microservices architecture.
