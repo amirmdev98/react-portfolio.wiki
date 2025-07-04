@@ -11,7 +11,7 @@ Highly motivated and results-oriented Backend Software Engineer with a proven tr
 ---
 
 ### **Technical Skills**
-**Languages & Frameworks:** Python (Django), C# (ASP.NET Core)  
+**Languages & Frameworks:** Python (Django), C# (ASP.NET Core), Golang
 **Databases:** PostgreSQL, MongoDB, InfluxDB  
 **Containerization & Orchestration:** Docker  
 **Messaging Queues:** Kafka, RabbitMQ  
