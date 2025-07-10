@@ -2,6 +2,7 @@
 Email: [amirmdavoodi103@gmail.com](mailto:amirmdavoodi103@gmail.com)  
 LinkedIn: linkedin.com/in/amirmohamd-davoodi  
 Location: Iran  
+Mobile: 09398656067
 
 ---
 
